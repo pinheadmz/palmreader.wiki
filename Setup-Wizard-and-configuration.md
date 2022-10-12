@@ -1,6 +1,6 @@
-<img width="1551" alt="Screen Shot 2022-10-12 at 6 19 08 PM" src="https://user-images.githubusercontent.com/2084648/195458528-2561f87a-a27d-4c43-bed8-d6fbac128730.png">
-
 # Terminal UI
+
+<img width="1551" alt="Screen Shot 2022-10-12 at 6 19 08 PM" src="https://user-images.githubusercontent.com/2084648/195458528-2561f87a-a27d-4c43-bed8-d6fbac128730.png">
 
 The setup wizard is a terminal UI with basic options for configuring hsd. Use your keyboard or mouse to configure and launch Palm Reader.
 
