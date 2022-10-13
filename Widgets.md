@@ -85,9 +85,36 @@ Atomic swap or "finalize with payment" is not yet supported. Click FINALIZE, CAN
 Enter recipient address and amount. Fee is set automatically by the wallet using the hsd fee estimator and updates periodically. May be manually adjusted. Click Create TX to confirm details on the `Sign Transaction` modal.
 
 
-
-
-
 # Page 2: Advanced
 
 <img width="1536" alt="page2" src="https://user-images.githubusercontent.com/2084648/195585935-ac43c82a-f937-462f-a1c8-c963b7926f5b.png">
+
+## Create Wallet (C)
+
+This widget creates or imports a wallet. Many of the fields are optional, and the fields that are used will specify the configuration of the wallet. The fields are in order of requirement from top-down:
+
+Name: all wallets must have a name.
+
+M, N: Set multisig policy. "1 of 1" is a standard pay to public key hash wallet.
+
+Ledger: Click this button with a Ledger device attached to create a watch-only wallet capable of signing on your device. No further interaction with this widget is necessary.
+
+Passphrase / Confirm: Enter wallet encryption passphrase twice. Note that Ledger wallets do NOT require a passphrase since private keys are handled by the device. Leave both fields blank to keep wallet unencrypted. Unencrypted wallets can be encrypted later using the [`Wallet Utilities`](wallet-utilities-u) widget.
+
+Import seed phrase: Enter a 12- or 24- word BIP39 seed phrase here to restore a wallet. Note that M and N values must also match the original wallet.
+
+## Create Account (E)
+
+Enter a new account name and your current wallet passphrase to create a new wallet account. All accounts inherit M and N values from the parent wallet. Current wallet name and existing accounts are displayed for convenience.
+
+## Import Transaction (I)
+
+Typically for use with multisig. Paste the partially-signed transaction as a blob of hex and click Import TX. Transaction will be decoded and displayed in the `Sign Transaction` modal for review and signing.
+
+## Wallet Utilities (U)
+
+Reveal seed phrase: enter your current wallet passphrase to display the wallet seed phrase. Press `escape` to hide it again.
+
+Rescan all wallets: Click Rescan to begin full blockchain rescan of all wallets. Current wallet sync status is displayed for convenience.
+
+Change passphrase: May also be used to encrypt an unencrypted wallet. Enter the old and new passphrases and click Update.
