@@ -111,6 +111,8 @@ Enter a new account name and your current wallet passphrase to create a new wall
 
 Typically for use with multisig. Paste the partially-signed transaction as a blob of hex and click Import TX. Transaction will be decoded and displayed in the `Sign Transaction` modal for review and signing.
 
+<img width="351" alt="import" src="https://user-images.githubusercontent.com/2084648/195628918-791c7542-655a-4e79-9457-15d8364b4bfc.png">
+
 ## Wallet Utilities (U)
 
 Reveal seed phrase: enter your current wallet passphrase to display the wallet seed phrase. Press `escape` to hide it again.
